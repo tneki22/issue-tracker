@@ -240,9 +240,8 @@ Liquibase применит те же миграции и создаст табл
     ![Смена статуса](images/change-status.png)
   - список пользователей:  
     ![Список пользователей](images/get-users.png)
-  - фильтрация задач по проекту (пример 1):  
-    ![Фильтр по проекту 1](images/filter-by-project-ID-1.png)
-  - фильтрация задач по проекту (пример 2):  
+  - фильтрация задач по проекту:  
+    ![Фильтр по проекту 1](images/filter-by-project-ID-1.png) 
     ![Фильтр по проекту 2](images/filter-by-project-ID-2.png)
   - таблицы в H2-консоли:  
     ![Таблицы H2 (1)](images/h2-console-tables1.png)  
