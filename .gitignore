@@ -1,0 +1,22 @@
+# Maven / Java
+target/
+*.log
+*.tmp
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# H2 database files (если вдруг переключишься на file-based)
+*.h2.db
+*.mv.db
+
+
